@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even Numbers Extractor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Even Numbers Extractor</h1>
+        
+        <div class="input-box">
+            <input type="text" id="numberInput" placeholder="Enter numbers: 1,2,3,4,5">
+            <button onclick="findEvenNumbers()">Find Even Numbers</button>
+        </div>
+
+        <div class="results">
+            <div class="result-section">
+                <h3>All Numbers:</h3>
+                <div id="allNumbers"></div>
+            </div>
+            
+            <div class="result-section">
+                <h3>Even Numbers:</h3>
+                <div id="evenNumbers"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
